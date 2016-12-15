@@ -1,3 +1,6 @@
-Install and setup
-* [Install](substance-bridge-install#install)
-* [Install](substance-bridge-install#setup)
+- [Install and Setup](substance-bridge-install)
+    - [Install](substance-bridge-install#install)
+    - [Setup](substance-bridge-install#setup)
+
+
+***
