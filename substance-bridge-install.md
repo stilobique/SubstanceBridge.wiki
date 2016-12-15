@@ -12,7 +12,7 @@ You can manually install this tools into your Blender addons path.
 ### Windows
 
 ```windows
-C:\Users\<user sessions>\AppData\Roaming\Blender Foundation\Blender\<X.YZ>\scripts\addons
+%APPDATA%\Roaming\Blender Foundation\Blender\<X.YZ>\scripts\addons
 ```
 
 ### Linux
