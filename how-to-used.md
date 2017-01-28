@@ -5,5 +5,8 @@ Choose your mesh and click on New Project, Blender create un obj file to send yo
 
 You can re-export your model if you have change anything -uv, material name..., choose your .spp path (substance file saving file) and Re-export.
 
+![Demonstration](https://github.com/stilobique/SubstanceBridge/wiki/Demonstration.gif)
+
+
 > When you re-export your mesh, don't forget to disable the Relative Path setup ; Painter can't find your file if isn't
 > an absolute path.
