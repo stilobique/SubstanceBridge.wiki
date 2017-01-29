@@ -3,5 +3,6 @@
     - [Install](substance-bridge-install#install)
     - [Setup](substance-bridge-install#setup)
 - [How to used](how-to-used)
+- [Samples File](Sample-File)
 - [F.A.Q.](f-a-q)
 - [Link Roadmap](roadmap)
