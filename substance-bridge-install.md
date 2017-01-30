@@ -26,3 +26,5 @@ cd ~/.config/blender/<X.YZ>/scripts/addons
 ## Setup
 Really simple to configure, go to Add-ons panel (File > User Preferences) and search Substance Bridge. Now you can add your Substance Painter path, in my case it's install with Steam.
 ![Substance Bridge Settings](http://nsm08.casimages.com/img/2016/12/15/16121501383311141114708894.jpg)
+
+> The Steam version are functional with this addon, but an pop-up message spwan from your steam software.
