@@ -1,6 +1,6 @@
 This add-ons make a bridge between Blender and Substance Painter (and other allegorithimic tool, later :) ).
 
-The last version are 0.3.1 ; actually only Substance Painter are functional.
+The last version are 0.5.4 ; actually only Substance Painter are functional.
 
 # Lien Interne
 * [Install and Setting](substance-bridge-install)
